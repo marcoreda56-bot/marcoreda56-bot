@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Merehan Emad 👋
+# Hi, I'm Marco Reda 👋
 
 ### Full-Stack Developer | Next.js • Node.js • React • Laravel
 
