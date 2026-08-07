@@ -1,242 +1,327 @@
-<div align="center">
+div align="center">
 
-# Hi, I'm Marco Reda 👋
+Hi, I'm Marco Reda 👋
 
-### Full-Stack Developer | Next.js • Node.js • React • Laravel
+Full-Stack Developer | Next.js • Node.js • React • Laravel
 
-Building scalable, maintainable, and user-focused web applications.
+I build modern web applications, backend systems, RESTful APIs, and scalable digital products.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&style=flat)](https://github.com/YOUR_USERNAME)
-[![GitHub Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat&logo=github)](https://github.com/YOUR_USERNAME?tab=followers)
+
 
 </div>
 
----
+👨‍💻 About Me
 
-## 👨‍💻 About Me
+I'm a Software Engineer and Full-Stack Developer with experience building responsive web applications, backend systems, dashboards, RESTful APIs, and production-focused digital platforms.
 
-I'm a **Software Engineer and Full-Stack Developer** with experience building
-modern web applications, RESTful APIs, backend systems, dashboards, and
-production-ready digital platforms.
+My main stack is Next.js, React, Node.js, Express.js, TypeScript, MongoDB, and SQL, with solid experience across open-source technologies including Laravel, PHP, Vue.js, Django, Ruby on Rails, and Linux.
 
-I specialize in **Next.js, React, Node.js, and TypeScript**, with strong
-experience across open-source technologies including **Laravel and PHP**.
+🎓 ITI Minya Graduate — Open Source Applications Development Track, 2026
 
-🎓 Graduate of **ITI Minya — Open Source Applications Development Track, 2026**
+🚀 Focused on full-stack web development and scalable application architecture
 
-- 🔭 Building full-stack web applications and scalable backend systems
-- 🌱 Continuously improving my software architecture and DevOps skills
-- ⚡ Comfortable working across frontend, backend, databases, and deployment
-- 🤝 Open to Full-Stack and Software Engineering opportunities
-- 💬 Ask me about Next.js, React, Node.js, Laravel, APIs, and databases
+🧩 Comfortable working across frontend, backend, databases, authentication, and deployment
 
----
+🌍 Based in Egypt
 
-## 🛠️ Technical Skills
+🤝 Open to Full-Stack Developer and Software Engineer opportunities
 
-### Frontend Development
+💬 Ask me about Next.js, React, Node.js, Laravel, REST APIs, and databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" alt="Frontend technologies" />
+🛠️ Tech Stack
+
+Frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap" alt="Frontend technologies" />
 </p>
 
-### Backend Development
+Backend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" alt="Backend technologies" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,django,ruby,rails" alt="Backend technologies" />
 </p>
 
-### Databases
+Databases
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" alt="Databases" />
 </p>
 
-### Tools and Development Workflow
+Tools & Workflow
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma" alt="Development tools" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma,vite" alt="Development tools" />
 </p>
 
----
-
-## 🚀 Featured Projects
+🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### 🪪 User-Centric Digital ID Platform
+🧠 DocuMind AI
 
-A full-stack digital identity and government services platform designed to
-help foreign residents access government services through a secure and
-user-friendly experience.
+A production-oriented AI document intelligence platform for secure document management, conversational search, and evidence-based answers using Retrieval-Augmented Generation.
 
-**Key Features**
+Highlights
 
-- Digital identity onboarding
-- Identity document management
-- AI-assisted document verification
-- Government service applications
-- Payments and appointment booking
-- AI legal assistant using RAG
-- Role-based administration system
+AI-powered conversations over uploaded documents
 
-**Tech Stack**
+Retrieval-Augmented Generation with source citations
 
-`Next.js` `Node.js` `MongoDB` `REST API` `JWT` `AI/RAG`
+Secure document access policies and audit logging
 
-[View Repository](YOUR_PROJECT_REPOSITORY) ·
-[Live Demo](YOUR_PROJECT_DEMO)
+Multi-tenant architecture and role-based permissions
 
-  </td>
-  <td width="50%" valign="top">
+Subscription, billing, quota, and notification workflows
 
-### 🎓 Tnzeem Academy Platform
+Background processing with Redis and worker services
 
-A bilingual training and professional development platform offering course
-discovery, instructor management, student registration, and administrative
-operations.
+Multimodal and vision capabilities for document understanding
 
-**Key Features**
+Tech Stack
 
-- Arabic and English interfaces
-- Responsive public website
-- Courses and categories management
-- Trainers and students management
-- Leads and enrollment workflow
-- Role-based admin dashboard
+Next.js Node.js Express TypeScript MongoDB Atlas Redis Docker AI/RAG
 
-**Tech Stack**
+Team/private project — repository link is not publicly listed.
 
-`React` `Next.js` `Node.js` `REST API` `Tailwind CSS` `Redux Toolkit`
+</td>
+<td width="50%" valign="top">
 
-[View Repository](YOUR_PROJECT_REPOSITORY) ·
-[Live Demo](YOUR_PROJECT_DEMO)
+📦 StockFlow Inventory
 
-  </td>
-  </tr>
+A modern inventory management dashboard for small and medium businesses, covering products, suppliers, purchases, sales, stock movements, reporting, and data backup.
 
-  <tr>
-    <td width="50%" valign="top">
+Highlights
 
-### 🤖 DocuMind AI
+Inventory, suppliers, and category management
 
-An intelligent document management and AI assistant platform designed for
-secure document processing, retrieval, and knowledge-based conversations.
+Purchase and sales order workflows
 
-**Key Features**
+Stock movement audit trail
 
-- AI-powered document conversations
-- Retrieval-Augmented Generation
-- Document access policies
-- Subscription and billing workflows
-- Notifications and audit logging
-- Multi-tenant architecture
+Charts, reports, search, filters, and CSV export
 
-**Tech Stack**
+Responsive interface and local data persistence
 
-`Next.js` `Node.js` `TypeScript` `MongoDB Atlas` `Redis` `Docker` `AI/RAG`
+Tech Stack
 
-[View Repository](YOUR_PROJECT_REPOSITORY) ·
-[Live Demo](YOUR_PROJECT_DEMO)
+React 19 TypeScript Tailwind CSS Vite Zod Recharts Vitest
 
-  </td>
-  <td width="50%" valign="top">
+Repository • Live Demo
 
-### 💬 WhatsApp Sales CRM
+</td>
+</tr>
 
-A customer relationship management system for handling WhatsApp
-conversations, customers, sales workflows, reports, templates, and AI
-assistant configurations.
+<tr>
+<td width="50%" valign="top">
 
-**Key Features**
+🎓 CourseBridge
 
-- Real-time conversations
-- Customer and staff management
-- CRM reports and workflows
-- WhatsApp message templates
-- AI assistant configuration
-- Arabic and English dashboard
+An Arabic-first, RTL course discovery platform with student interest capture and an administrative management dashboard.
 
-**Tech Stack**
+Highlights
 
-`React` `Node.js` `Redux Toolkit` `WebSockets` `REST API` `Tailwind CSS`
+Arabic RTL responsive interface
 
-[View Repository](YOUR_PROJECT_REPOSITORY) ·
-[Live Demo](YOUR_PROJECT_DEMO)
+Course search and advanced filtering
 
-  </td>
-  </tr>
+Course details and student interest forms
+
+Admin dashboard for courses and leads
+
+Form validation, CSV export, and test coverage
+
+Tech Stack
+
+React 19 TypeScript Tailwind CSS React Router Zod Vitest
+
+Repository • Live Demo
+
+</td>
+<td width="50%" valign="top">
+
+📈 LeadPilot CRM
+
+A sales lead management dashboard for organizing customer leads, pipeline stages, follow-ups, activity history, and business analytics.
+
+Highlights
+
+Lead CRUD, search, filters, and pagination
+
+Pipeline value and conversion analytics
+
+Follow-up and activity tracking
+
+CSV export and configurable settings
+
+Responsive dashboard experience
+
+Tech Stack
+
+React TypeScript Vite Tailwind CSS Vitest
+
+Repository • Live Demo
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+💼 Multi-Role Job Board
+
+A job board platform built for candidates, employers, and administrators, with role-based workflows and modern state management.
+
+Highlights
+
+Candidate, employer, and admin experiences
+
+Job discovery and management flows
+
+Vue Composition API architecture
+
+State management with Pinia
+
+Responsive user interface
+
+Tech Stack
+
+Vue 3 Vite Pinia Tailwind CSS JavaScript
+
+Repository
+
+</td>
+<td width="50%" valign="top">
+
+☕ ITI Cafeteria System
+
+A PHP-based cafeteria management project developed during the ITI Open Source track.
+
+Highlights
+
+Product and order management
+
+User-facing cafeteria workflow
+
+Server-side PHP implementation
+
+Relational database integration
+
+Tech Stack
+
+PHP MySQL HTML CSS JavaScript
+
+Repository
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🗄️ Bash DBMS
+
+A command-line database management system implemented with Bash scripting.
+
+Highlights
+
+Database and table creation
+
+Record insertion, selection, update, and deletion
+
+Terminal-based interaction
+
+Linux and shell scripting fundamentals
+
+Tech Stack
+
+Bash Linux Shell Scripting
+
+Repository
+
+</td>
+<td width="50%" valign="top">
+
+🔐 Full-Stack Engineering Focus
+
+I design and build complete web solutions, from responsive interfaces and state management to backend APIs, databases, authentication, deployment, and production maintenance.
+
+Core Areas
+
+Full-stack architecture
+
+RESTful API design
+
+Authentication and authorization
+
+Database modeling
+
+Testing and code quality
+
+Dockerized development workflows
+
+Primary Stack
+
+Next.js React Node.js TypeScript MongoDB SQL
+
+</td>
+</tr>
 </table>
 
----
-
-## 📊 GitHub Analytics
+📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcoreda56-bot&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Marco Reda GitHub statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcoreda56-bot&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Marco Reda most used languages" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=marcoreda56-bot&theme=transparent&hide_border=true" alt="Marco Reda GitHub contribution streak" />
 
 </div>
 
----
-
-## 🏆 GitHub Trophies
+📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=marcoreda56-bot&theme=github-compact&hide_border=true&area=true" alt="Marco Reda contribution activity graph" />
 
 </div>
 
----
+🎓 Education
 
-## 📈 Contribution Activity
+Information Technology Institute — ITI
+
+Open Source Applications Development Track
+
+Minya Branch
+
+Class of 2026
+
+Full-stack web development
+
+Open-source technologies
+
+Databases and software engineering
+
+Linux, deployment, and development workflows
+
+🌐 Connect With Me
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution graph" />
+
 
 </div>
 
----
-
-## 🎓 Education
-
-### Information Technology Institute — ITI
-
-**Open Source Applications Development Track**
-
-- ITI Minya Branch
-- Class of 2026
-- Full-stack and open-source software development
-- Web development, databases, software engineering, and deployment
-
----
-
-## 🌐 Connect With Me
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-</div>
-
----
-
-<div align="center">
-
-### Let's build something impactful together.
+Building reliable software, one feature at a time.
 
 </div>
