@@ -1,27 +1,242 @@
-# 💫 About Me:
-Software Engineer & Full-Stack Developer.<br>Currently studying at ITI in the Open Source track.<br>Experienced in building web applications<br>and backend systems.
+<div align="center">
 
+# Hi, I'm Merehan Emad 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/marco-reda-95b096231/) 
+### Full-Stack Developer | Next.js • Node.js • React • Laravel
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=marcoreda56-bot&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=marcoreda56-bot&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=marcoreda56-bot&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Building scalable, maintainable, and user-focused web applications.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=marcoreda56-bot&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&style=flat)](https://github.com/YOUR_USERNAME)
+[![GitHub Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat&logo=github)](https://github.com/YOUR_USERNAME?tab=followers)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=marcoreda56-bot&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=marcoreda56-bot&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm a **Software Engineer and Full-Stack Developer** with experience building
+modern web applications, RESTful APIs, backend systems, dashboards, and
+production-ready digital platforms.
+
+I specialize in **Next.js, React, Node.js, and TypeScript**, with strong
+experience across open-source technologies including **Laravel and PHP**.
+
+🎓 Graduate of **ITI Minya — Open Source Applications Development Track, 2026**
+
+- 🔭 Building full-stack web applications and scalable backend systems
+- 🌱 Continuously improving my software architecture and DevOps skills
+- ⚡ Comfortable working across frontend, backend, databases, and deployment
+- 🤝 Open to Full-Stack and Software Engineering opportunities
+- 💬 Ask me about Next.js, React, Node.js, Laravel, APIs, and databases
+
+---
+
+## 🛠️ Technical Skills
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" alt="Frontend technologies" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" alt="Backend technologies" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" alt="Databases" />
+</p>
+
+### Tools and Development Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma" alt="Development tools" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🪪 User-Centric Digital ID Platform
+
+A full-stack digital identity and government services platform designed to
+help foreign residents access government services through a secure and
+user-friendly experience.
+
+**Key Features**
+
+- Digital identity onboarding
+- Identity document management
+- AI-assisted document verification
+- Government service applications
+- Payments and appointment booking
+- AI legal assistant using RAG
+- Role-based administration system
+
+**Tech Stack**
+
+`Next.js` `Node.js` `MongoDB` `REST API` `JWT` `AI/RAG`
+
+[View Repository](YOUR_PROJECT_REPOSITORY) ·
+[Live Demo](YOUR_PROJECT_DEMO)
+
+  </td>
+  <td width="50%" valign="top">
+
+### 🎓 Tnzeem Academy Platform
+
+A bilingual training and professional development platform offering course
+discovery, instructor management, student registration, and administrative
+operations.
+
+**Key Features**
+
+- Arabic and English interfaces
+- Responsive public website
+- Courses and categories management
+- Trainers and students management
+- Leads and enrollment workflow
+- Role-based admin dashboard
+
+**Tech Stack**
+
+`React` `Next.js` `Node.js` `REST API` `Tailwind CSS` `Redux Toolkit`
+
+[View Repository](YOUR_PROJECT_REPOSITORY) ·
+[Live Demo](YOUR_PROJECT_DEMO)
+
+  </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+
+### 🤖 DocuMind AI
+
+An intelligent document management and AI assistant platform designed for
+secure document processing, retrieval, and knowledge-based conversations.
+
+**Key Features**
+
+- AI-powered document conversations
+- Retrieval-Augmented Generation
+- Document access policies
+- Subscription and billing workflows
+- Notifications and audit logging
+- Multi-tenant architecture
+
+**Tech Stack**
+
+`Next.js` `Node.js` `TypeScript` `MongoDB Atlas` `Redis` `Docker` `AI/RAG`
+
+[View Repository](YOUR_PROJECT_REPOSITORY) ·
+[Live Demo](YOUR_PROJECT_DEMO)
+
+  </td>
+  <td width="50%" valign="top">
+
+### 💬 WhatsApp Sales CRM
+
+A customer relationship management system for handling WhatsApp
+conversations, customers, sales workflows, reports, templates, and AI
+assistant configurations.
+
+**Key Features**
+
+- Real-time conversations
+- Customer and staff management
+- CRM reports and workflows
+- WhatsApp message templates
+- AI assistant configuration
+- Arabic and English dashboard
+
+**Tech Stack**
+
+`React` `Node.js` `Redux Toolkit` `WebSockets` `REST API` `Tailwind CSS`
+
+[View Repository](YOUR_PROJECT_REPOSITORY) ·
+[Live Demo](YOUR_PROJECT_DEMO)
+
+  </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution graph" />
+
+</div>
+
+---
+
+## 🎓 Education
+
+### Information Technology Institute — ITI
+
+**Open Source Applications Development Track**
+
+- ITI Minya Branch
+- Class of 2026
+- Full-stack and open-source software development
+- Web development, databases, software engineering, and deployment
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build something impactful together.
+
+</div>
