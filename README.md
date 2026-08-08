@@ -246,15 +246,26 @@ I design and build complete web solutions, from responsive interfaces and state 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcoreda56-bot&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Marco Reda GitHub statistics" />
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marcoreda56-bot&theme=github"
+  alt="Marco Reda GitHub Stats"
+/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcoreda56-bot&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Marco Reda most used languages" />
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marcoreda56-bot&theme=github"
+  alt="Marco Reda Languages"
+/>
 
 </div>
 
+<br/>
+
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=marcoreda56-bot&theme=transparent&hide_border=true" alt="Marco Reda GitHub contribution streak" />
+<img
+  src="https://streak-stats.demolab.com?user=marcoreda56-bot&theme=transparent&hide_border=true"
+  alt="Marco Reda GitHub contribution streak"
+/>
 
 </div>
 ---
