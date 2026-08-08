@@ -59,166 +59,92 @@ My main stack is **Next.js, React, Node.js, Express.js, TypeScript, MongoDB, and
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🧠 DocuMind AI
+**AI-powered document intelligence platform for secure document management, conversational search, and evidence-based answers.**
 
-A production-oriented AI document intelligence platform for secure document management, conversational search, and evidence-based answers using Retrieval-Augmented Generation.
+Built around Retrieval-Augmented Generation, document processing, multi-tenant access control, background workers, and production billing workflows.
 
 **Highlights**
-
-- AI-powered conversations over uploaded documents
-- Retrieval-Augmented Generation with source citations
-- Secure document access policies and audit logging
-- Multi-tenant architecture and role-based permissions
+- AI conversations over uploaded documents
+- Retrieval-Augmented Generation with citations
+- Multi-tenant architecture and role-based access
+- MongoDB Atlas with Redis-powered background processing
 - Subscription, billing, quota, and notification workflows
-- Background processing with Redis and worker services
-- Multimodal and vision capabilities for document understanding
+- Multimodal and vision-based document understanding
 
-**Tech Stack**
-
+**Tech Stack**  
 `Next.js` `Node.js` `Express` `TypeScript` `MongoDB Atlas` `Redis` `Docker` `AI/RAG`
 
-> Team/private project — repository link is not publicly listed.
+> Private / team project
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### 📦 StockFlow Inventory
+**Inventory management platform for small and medium-sized businesses.**
 
-A modern inventory management dashboard for small and medium businesses, covering products, suppliers, purchases, sales, stock movements, reporting, and data backup.
+Designed to manage products, suppliers, purchases, sales, stock movements, and business reporting through a responsive dashboard.
 
 **Highlights**
-
-- Inventory, suppliers, and category management
-- Purchase and sales order workflows
+- Product, supplier, and category management
+- Purchase and sales workflows
 - Stock movement audit trail
-- Charts, reports, search, filters, and CSV export
-- Responsive interface and local data persistence
+- Search, filtering, charts, and reporting
+- CSV export and responsive UI
 
-**Tech Stack**
-
+**Tech Stack**  
 `React 19` `TypeScript` `Tailwind CSS` `Vite` `Zod` `Recharts` `Vitest`
 
-[Repository](https://github.com/marcoreda56-bot/stockflow-inventory) • [Live Demo](https://stockflow-inventory-beta.vercel.app)
+[View Repository](https://github.com/marcoreda56-bot/stockflow-inventory) • [Live Demo](https://stockflow-inventory-beta.vercel.app)
 
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🎓 CourseBridge
+**Arabic-first course discovery and management platform with RTL support.**
 
-An Arabic-first, RTL course discovery platform with student interest capture and an administrative management dashboard.
+Built for students and administrators, including course discovery, filtering, interest forms, and management workflows.
 
 **Highlights**
-
-- Arabic RTL responsive interface
+- Full Arabic RTL experience
 - Course search and advanced filtering
-- Course details and student interest forms
-- Admin dashboard for courses and leads
-- Form validation, CSV export, and test coverage
+- Student interest and registration flows
+- Administrative course and lead management
+- Responsive UI and form validation
 
-**Tech Stack**
-
+**Tech Stack**  
 `React 19` `TypeScript` `Tailwind CSS` `React Router` `Zod` `Vitest`
 
-[Repository](https://github.com/marcoreda56-bot/coursebridge-platform) • [Live Demo](https://coursebridge-platform.vercel.app)
+[View Repository](https://github.com/marcoreda56-bot/coursebridge-platform) • [Live Demo](https://coursebridge-platform.vercel.app)
 
-</td>
-<td width="50%" valign="top">
-
-### 📈 LeadPilot CRM
-
-A sales lead management dashboard for organizing customer leads, pipeline stages, follow-ups, activity history, and business analytics.
-
-**Highlights**
-
-- Lead CRUD, search, filters, and pagination
-- Pipeline value and conversion analytics
-- Follow-up and activity tracking
-- CSV export and configurable settings
-- Responsive dashboard experience
-
-**Tech Stack**
-
-`React` `TypeScript` `Vite` `Tailwind CSS` `Vitest`
-
-[Repository](https://github.com/marcoreda56-bot/leadpilot-crm) • [Live Demo](https://leadpilot-crm.vercel.app)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 💼 Multi-Role Job Board
+**Role-based job board platform for candidates, employers, and administrators.**
 
-A job board platform built for candidates, employers, and administrators, with role-based workflows and modern state management.
+Focused on job discovery, employer workflows, state management, and responsive frontend architecture.
 
 **Highlights**
-
 - Candidate, employer, and admin experiences
-- Job discovery and management flows
-- Vue Composition API architecture
-- State management with Pinia
-- Responsive user interface
+- Job discovery and management workflows
+- Role-based UI behavior
+- State management using Pinia
+- Responsive application structure
 
-**Tech Stack**
-
+**Tech Stack**  
 `Vue 3` `Vite` `Pinia` `Tailwind CSS` `JavaScript`
 
-[Repository](https://github.com/marcoreda56-bot/VueJsProject)
+[View Repository](https://github.com/marcoreda56-bot/VueJsProject)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### ☕ ITI Cafeteria System
+**Cafeteria management application developed during the ITI Open Source track.**
 
-A PHP-based cafeteria management project developed during the ITI Open Source track.
+Covers products, users, orders, and backend CRUD workflows using PHP and a relational database.
 
-**Highlights**
-
-- Product and order management
-- User-facing cafeteria workflow
-- Server-side PHP implementation
-- Relational database integration
-
-**Tech Stack**
-
+**Tech Stack**  
 `PHP` `MySQL` `HTML` `CSS` `JavaScript`
 
-[Repository](https://github.com/marcoreda56-bot/PHP_ITI_Cafeteria)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🗄️ Bash DBMS
-
-A command-line database management system implemented with Bash scripting.
-
-**Highlights**
-
-- Database and table creation
-- Record insertion, selection, update, and deletion
-- Terminal-based interaction
-- Linux and shell scripting fundamentals
-
-**Tech Stack**
-
-`Bash` `Linux` `Shell Scripting`
-
-[Repository](https://github.com/marcoreda56-bot/bash-dbms)
-
-</td>
-<td width="50%" valign="top">
-
+[View Repository](https://github.com/marcoreda56-bot/PHP_ITI_Cafeteria)
 ### 🔐 Full-Stack Engineering Focus
 
 I design and build complete web solutions, from responsive interfaces and state management to backend APIs, databases, authentication, deployment, and production maintenance.
