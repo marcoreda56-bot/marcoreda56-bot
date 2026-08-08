@@ -257,7 +257,6 @@ I design and build complete web solutions, from responsive interfaces and state 
 <img src="https://streak-stats.demolab.com?user=marcoreda56-bot&theme=transparent&hide_border=true" alt="Marco Reda GitHub contribution streak" />
 
 </div>
-
 ---
 
 ## 📈 Contribution Activity
