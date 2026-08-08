@@ -247,6 +247,17 @@ I design and build complete web solutions, from responsive interfaces and state 
 <div align="center">
 
 <img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marcoreda56-bot&theme=github"
+  alt="Marco Reda GitHub Profile Summary"
+/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img
   src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marcoreda56-bot&theme=github"
   alt="Marco Reda GitHub Stats"
 />
@@ -268,16 +279,6 @@ I design and build complete web solutions, from responsive interfaces and state 
 />
 
 </div>
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=marcoreda56-bot&theme=github-compact&hide_border=true&area=true" alt="Marco Reda contribution activity graph" />
-
-</div>
-
 ---
 
 ## 🎓 Education
